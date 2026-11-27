@@ -1,0 +1,11 @@
+name: Rampart
+website_url: https://penpalabs.github.io/rampart/
+description: Uptime monitoring and observability in one binary, with status pages, on-call, error tracking, traces, logs and RUM.
+licenses:
+  - AGPL-3.0
+platforms:
+  - Rust
+  - Docker
+tags:
+  - Monitoring & Status Pages, Log Management, Metrics & Metric Collection
+source_code_url: https://github.com/penpalabs/rampart
